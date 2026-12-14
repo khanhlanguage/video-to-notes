@@ -2,11 +2,13 @@
 
 Turn a YouTube, TikTok or Facebook video link into a Markdown note: the full transcript, plus an optional AI summary.
 
-[![Powered by Supadata](https://img.shields.io/badge/Powered%20by-Supadata-black)](https://supadata.ai)
+[![Powered by Supadata](https://img.shields.io/badge/Powered%20by-Supadata-black)](https://supadata.ai/r/JW5PNDMD)
+
+Transcripts come from [Supadata](https://supadata.ai/r/JW5PNDMD) through its official JavaScript SDK. This is my personal link: I earn API credits for sharing this project.
 
 ## Setup
 
-You need Node.js 20.12 or newer and a [Supadata](https://supadata.ai) API key.
+You need Node.js 20.12 or newer and a [Supadata](https://supadata.ai/r/JW5PNDMD) API key.
 
 ```bash
 npm install
