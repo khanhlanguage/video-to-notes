@@ -2,7 +2,7 @@
 
 Turn a YouTube, TikTok or Facebook video link into a Markdown note: the full transcript, plus an optional AI summary.
 
-[![Powered by Supadata](https://img.shields.io/badge/Powered%20by-Supadata-black)](https://supadata.ai/r/JW5PNDMD)
+<a href="https://supadata.ai/r/JW5PNDMD" rel="sponsored" target="_blank"><img src="https://supadata.ai/badge/powered-by-supadata-light.svg" alt="Powered by Supadata" width="232" height="54" /></a>
 
 Transcripts come from [Supadata](https://supadata.ai/r/JW5PNDMD) through its official JavaScript SDK. This is my personal link: I earn API credits for sharing this project.
 
